@@ -1,0 +1,6 @@
+print ('welcome to programming')
+print (6)
+print ('Hello \n' )
+print ('Hello', 8)
+print ('welcome to', end=' ')
+print('codingal')

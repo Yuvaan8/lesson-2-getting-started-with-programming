@@ -1,0 +1,15 @@
+name='Aarav'
+birthday= '19th November'
+print(name + 'was born on' +  birthday)
+name2 = 'pujit'
+birthday2 = '11th August'
+print(name2 + 'was born on' + birthday2)
+name3= 'Aahaan'
+birthday3 = '23rd May'
+print(name3 + 'was born on' + birthday3)
+name4 = 'Prathamesh'
+birthday4 = '21st November'
+print(name4 + 'was born on'+ birthday4)
+name5 = 'Vihaan'
+birthday5 = '6th March'
+print(name5 + 'was born on' + birthday5)
